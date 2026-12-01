@@ -1,11 +1,45 @@
 @import './styles/variables.css';
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-text);
     font-family: var(--font-primary);
+    line-height: 1.6;
 }
 
 h1,
 h2,
 h3 {
     font-family: var(--font-heading);
+    line-height: 1.2;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+:focus-visible {
+    outline: 3px solid var(--color-text);
+    outline-offset: 4px;
+}
+
+::selection {
+    background-color: var(--color-blue);
+    color: var(--color-text);
 }
