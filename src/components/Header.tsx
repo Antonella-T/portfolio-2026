@@ -2,24 +2,41 @@ import avatar from '../assets/illustrations/avatar.png';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import '../styles/components/_header.scss';
 import '../styles/components/_buttons.scss';
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 
 const Header = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
+    const menuButtonRef = useRef<HTMLButtonElement>(null);
 
     const toggleMenu = () => {
         setIsMenuOpen(prev => !prev);
     };
 
+    const closeMenu = () => {
+        setIsMenuOpen(false);
+    };
+
+    const closeMenuAndRestoreFocus = () => {
+        closeMenu();
+        menuButtonRef.current?.focus();
+    };
+
+    const handleKeyDown = (event: React.KeyboardEvent<HTMLElement>) => {
+        if (event.key === 'Escape' && isMenuOpen) {
+            closeMenuAndRestoreFocus();
+        }
+    };
+
     return (
-        <header className="header">
+        <header className="header" onKeyDown={handleKeyDown}>
             <div className="container header-container">
                 <button type={"button"}
                         aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
                         className="header-burger-menu"
                         aria-expanded={isMenuOpen}
                         aria-controls="main-navigation"
-                        onClick={toggleMenu}>
+                        onClick={toggleMenu}
+                        ref={menuButtonRef}>
                     {isMenuOpen ? (
                         <X size={25} strokeWidth={1.5} aria-hidden="true" />
                     ) : (
@@ -36,10 +53,16 @@ const Header = () => {
                      aria-label="Main navigation"
                      id="main-navigation">
                     <ul>
-                        <li><a href="#home" aria-current="location">Home</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li>
+                            <a href="#home"
+                               aria-current="location"
+                               onClick={closeMenu}>
+                               Home
+                            </a>
+                        </li>
+                        <li><a href="#projects" onClick={closeMenu}>Projects</a></li>
+                        <li><a href="#about" onClick={closeMenu}>About</a></li>
+                        <li><a href="#contact" onClick={closeMenu}>Contact</a></li>
                     </ul>
                 </nav>
 
