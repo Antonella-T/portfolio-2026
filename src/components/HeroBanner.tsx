@@ -7,7 +7,7 @@ const HeroBanner = () => {
     return (
         <section className="hero-banner" id="home">
             <div className="container hero-banner__container">
-                <img src={banner} alt=""/>
+                <img className="hero-banner__img" src={banner} alt=""/>
 
                 <div className="hero-banner__content">
                     <p className="hero-banner__subtext">HI I'M</p>

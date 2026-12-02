@@ -28,14 +28,31 @@
         align-items: center;
         gap: var(--spacing-1xl);
 
-        img {
-            max-width: 610px;
-            width: 100%;
-        }
-
         @media (max-width: 768px) {
             // Mobile styles
             flex-direction: column-reverse;
+        }
+    }
+
+    &__img {
+        max-width: 610px;
+        width: 100%;
+        flex-basis: 50%;
+        min-width: 0;
+
+        @media (max-width: 768px) {
+            // Mobile styles
+            flex-basis: auto;
+        }
+    }
+
+    &__content {
+        flex-basis: 50%;
+        min-width: 0;
+
+        @media (max-width: 768px) {
+            // Mobile styles
+            flex-basis: auto;
         }
     }
 
@@ -91,7 +108,7 @@
     }
 
     &__text {
-        font-size: 18px;
+        font-size: var(--font-size-lg);
 
         @media (max-width: 768px) {
             // Mobile styles
