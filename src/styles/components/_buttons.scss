@@ -11,5 +11,10 @@
         svg {
             margin-left: 10px;
         }
+
+        &--dark {
+            background-color: var(--color-text);
+            color: white;
+        }
     }
 }

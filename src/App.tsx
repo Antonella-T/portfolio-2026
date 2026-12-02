@@ -1,5 +1,6 @@
 import './App.css'
 import Header from "./components/Header";
+import HeroBanner from "./components/HeroBanner.tsx";
 
 function App() {
   return (
@@ -7,8 +8,7 @@ function App() {
         <Header />
 
           <main>
-            <h1>Hi, I'm Antonella!</h1>
-            <p>Frontend & accessibility developer</p>
+              <HeroBanner />
           </main>
       </>
   )
