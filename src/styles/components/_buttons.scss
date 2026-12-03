@@ -24,4 +24,28 @@
     border-radius: 15px;
     padding: 5px 15px;
     font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 700;
+
+    svg {
+        color: var(--color-orange-alt);
+        margin-right: 5px;
+    }
+
+    &--green {
+        svg {
+            color: var(--color-green-dark);
+        }
+    }
+
+    &--green {
+        background-color: var(--color-light-green);
+    }
+
+    &-container {
+        display: flex;
+        gap: 20px;
+    }
 }
