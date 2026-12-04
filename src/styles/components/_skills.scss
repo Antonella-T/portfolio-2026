@@ -1,0 +1,28 @@
+.skills {
+    background-color: var(--color-blue-light);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+
+    &__content {
+        list-style: none;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+        gap: 20px;
+    }
+
+    &__item {
+        background-color: white;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &__title {
+        font-size: 3rem;
+        margin: 0 0 10px;
+    }
+}

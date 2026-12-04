@@ -1,8 +1,10 @@
-import './App.css'
+import './App.css';
+import "./styles/components/_info-grid.scss";
 import Header from "./components/Header";
 import HeroBanner from "./components/HeroBanner.tsx";
 import Projects from "./components/Projects.tsx";
 import About from "./components/About.tsx";
+import Skills from "./components/Skills.tsx";
 
 function App() {
   return (
@@ -13,6 +15,10 @@ function App() {
               <HeroBanner />
               <Projects />
               <About />
+              < div className="container info-grid">
+                  <Skills />
+                  {/* <Contact /> */}
+              </div>
           </main>
       </>
   )
