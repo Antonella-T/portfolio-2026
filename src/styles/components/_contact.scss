@@ -1,0 +1,41 @@
+.contact {
+    background-color: var(--color-light-pink);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 55%;
+        max-width: 450px;
+        height: 210px;
+        background-position: bottom right;
+        pointer-events: none;
+        background-image: url("../../src/assets/illustrations/contact.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        display: block;
+
+        @media (max-width: 768px) {
+            display: none;
+        }
+    }
+
+    &__content {
+        position: relative;
+        z-index: 1;
+    }
+
+    &__title {
+        font-size: 3rem;
+        margin: 0 0 10px;
+    }
+
+    &__btn {
+        margin-top: var(--spacing-xl);
+    }
+}

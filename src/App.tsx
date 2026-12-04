@@ -5,6 +5,7 @@ import HeroBanner from "./components/HeroBanner.tsx";
 import Projects from "./components/Projects.tsx";
 import About from "./components/About.tsx";
 import Skills from "./components/Skills.tsx";
+import Contact from "./components/Contact.tsx";
 
 function App() {
   return (
@@ -17,7 +18,7 @@ function App() {
               <About />
               < div className="container info-grid">
                   <Skills />
-                  {/* <Contact /> */}
+                  <Contact />
               </div>
           </main>
       </>
