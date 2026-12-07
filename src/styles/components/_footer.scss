@@ -1,0 +1,29 @@
+.footer {
+    border-top: 1px solid color-mix(in srgb, var(--color-text) 15%, transparent);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    gap: 20px;
+
+    @media (max-width: 480px) {
+        flex-direction: column;
+    }
+
+    &__content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    &__icon-link {
+        color: var(--color-text);
+        display: flex;
+    }
+
+    &__copyright {
+        font-size: var(--font-size-sm);
+    }
+}
