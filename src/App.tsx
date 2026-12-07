@@ -6,6 +6,7 @@ import Projects from "./components/Projects.tsx";
 import About from "./components/About.tsx";
 import Skills from "./components/Skills.tsx";
 import Contact from "./components/Contact.tsx";
+import Footer from "./components/Footer.tsx";
 
 function App() {
   return (
@@ -21,6 +22,8 @@ function App() {
                   <Contact />
               </div>
           </main>
+
+          <Footer />
       </>
   )
 }

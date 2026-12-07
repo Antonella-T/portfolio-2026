@@ -28,7 +28,7 @@ const Header = () => {
     };
 
     return (
-        <header className="header" onKeyDown={handleKeyDown}>
+        <header className="header" onKeyDown={handleKeyDown} id="top" tabIndex={-1}>
             <div className="container header-container">
                 <button type={"button"}
                         aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
