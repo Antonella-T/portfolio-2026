@@ -8,6 +8,27 @@
         display: flex;
         align-items: center;
         width: fit-content;
+        position: relative;
+        overflow: hidden;
+        isolation: isolate;
+        transition: color 0.3s ease;
+
+        &::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-color: var(--color-light-pink);
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+            z-index: -1;
+        }
+
+        &:hover,
+        &:focus-visible {
+            &::before {
+                transform: translateY(0);
+            }
+        }
 
         svg {
             margin-left: 10px;
@@ -16,6 +37,18 @@
         &--dark {
             background-color: var(--color-text);
             color: white;
+            transition: background-color ease-in-out 0.2s,
+                        color ease-in-out 0.2s;
+
+            &::before {
+                display: none;
+            }
+
+            &:hover,
+            &:focus {
+                background-color: var(--color-orange);
+                color: var(--color-text);
+            }
         }
     }
 
@@ -28,6 +61,16 @@
         width: 30px;
         height: 30px;
         border-radius: 20px;
+        background-color: transparent;
+        scale: 1;
+        transition: background-color ease-in-out 0.2s,
+                    scale ease-in-out 0.2s;
+
+        &:hover,
+        &:focus {
+            background-color: var(--color-orange);
+            scale: 1.1;
+        }
     }
 }
 
@@ -47,13 +90,11 @@
     }
 
     &--green {
+        background-color: var(--color-light-green);
+
         svg {
             color: var(--color-green-dark);
         }
-    }
-
-    &--green {
-        background-color: var(--color-light-green);
     }
 
     &-container {

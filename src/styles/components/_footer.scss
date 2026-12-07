@@ -21,6 +21,12 @@
     &__icon-link {
         color: var(--color-text);
         display: flex;
+        transition: color ease-in-out 0.2s;
+
+        &:hover,
+        &:focus {
+            color: var(--color-orange);
+        }
     }
 
     &__copyright {
