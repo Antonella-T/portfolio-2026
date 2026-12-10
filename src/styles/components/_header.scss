@@ -1,5 +1,8 @@
 .header {
-    margin: 15px 0;
+    padding: 15px 0;
+    position: relative;
+    z-index: 100;
+    background-color: var(--color-background);
 
      &-container {
          display: flex;
@@ -8,7 +11,7 @@
 
          @media (max-width: 768px) {
              // Mobile styles
-             flex-wrap: wrap;
+
          }
      }
 
@@ -85,8 +88,13 @@
 
             &.is-open {
                 display: block;
-                flex-basis: 100%;
-                order: 1;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--color-background);
+                padding: var(--spacing-lg);
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
 
                 ul {
                     flex-direction: column;
@@ -121,5 +129,17 @@
             cursor: pointer;
             color: var(--color-text);
         }
+    }
+}
+
+.header-overlay {
+    display: none;
+
+    @media (max-width: 768px) {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background-color: rgba(41, 41, 41, 0.35);
+        z-index: 99;
     }
 }
