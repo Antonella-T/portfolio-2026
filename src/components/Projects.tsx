@@ -1,8 +1,8 @@
 import '../styles/components/_buttons.scss';
 import '../styles/components/_projects.scss';
-import projects1 from '../assets/illustrations/projects-1.png';
-import projects2 from '../assets/illustrations/projects-2.png';
-import projects3 from '../assets/illustrations/projects-3.png';
+import projects1 from '../assets/illustrations/projects-1.webp';
+import projects2 from '../assets/illustrations/projects-2.webp';
+import projects3 from '../assets/illustrations/projects-3.webp';
 
 const Projects = () => {
     return (
