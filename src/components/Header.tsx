@@ -1,4 +1,4 @@
-import avatar from '../assets/illustrations/avatar.png';
+import avatar from '../assets/illustrations/avatar.webp';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import '../styles/components/_header.scss';
 import '../styles/components/_buttons.scss';

@@ -1,4 +1,4 @@
-import banner from '../assets/illustrations/banner.png';
+import banner from '../assets/illustrations/banner.webp';
 import '../styles/components/_heroBanner.scss';
 import '../styles/components/_buttons.scss';
 import { ArrowRight } from 'lucide-react';

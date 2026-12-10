@@ -1,6 +1,6 @@
 import '../styles/components/_buttons.scss';
 import '../styles/components/_about.scss';
-import about from '../assets/illustrations/about.png';
+import about from '../assets/illustrations/about-me.webp';
 import {MapPin, Laptop} from 'lucide-react';
 
 const About = () => {
